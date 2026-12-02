@@ -31,7 +31,3 @@ Copy `align-groups.vim` into your plugin directory, or source it:
 ```vim
 :source /path/to/align-groups.vim
 ```
-
-## License
-
-MIT — see [LICENSE](LICENSE).
